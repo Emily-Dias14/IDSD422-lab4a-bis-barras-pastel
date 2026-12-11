@@ -1,7 +1,7 @@
 # Informe — Barras y pastel: reporte para gerencia (Práctica 4a-bis)
 
 **Para:** Gerencia de RetailAndina S.A. · **De:** Equipo de Business Intelligence · **Fecha:** 10/12/2026
-**Integrantes:** _________________ · _________________
+**Integrante:** Emily Dias · **Repositorio:** github.com/Emily-Dias14/IDSD422-lab4a-bis-barras-pastel
 
 ## Resumen ejecutivo
 
@@ -61,4 +61,4 @@ En **días**, la región con más registros es Sierra (168). En **dólares por d
 
 **Por día, la región que más vende es Costa:** 2,212 USD frente a 1,588 USD de Sierra, alrededor de 39 % más. Sierra tiene más días (60 %) solo porque opera 3 sucursales contra 2, y por eso también suma algo más en dólares totales (51.8 %). Si se mira solo el conteo de días, se llega a una conclusión equivocada. Para evaluar el rendimiento hay que usar los dólares por día; Guayaquil Centro es la sucursal de referencia y Cuenca la que más margen tiene para mejorar.
 
-*Código:* `scripts/practica_barras_pastel.py`. Se ejecuta desde la raíz con `python scripts/practica_barras_pastel.py` y guarda las 6 figuras en `figuras/`.
+*Código:* `scripts/practica_barras_pastel.py` (Python) y `scripts/practica_barras_pastel.R` (R, versión bonus). Ambos se ejecutan desde la raíz (`python scripts/practica_barras_pastel.py` o `Rscript scripts/practica_barras_pastel.R`), dan las mismas cifras y guardan las 6 figuras en `figuras/`.
